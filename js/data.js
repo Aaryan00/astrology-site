@@ -175,6 +175,7 @@ window.SITE_DATA = {
   /* ---- Gallery items. `caption` is also used as the image alt text (see js/gallery.js). */
   gallery: [
     /* ----- Celebrities (actors, cricketers, film personalities) — shown first ----- */
+    { img: "/images/gallery/amit-agarwal-with-ad-guru-bharat-dabholkar.jpg", cat: "celebrities", caption: "Shri Shri Amit Agarwal with Bharat Dabholkar — Indian ad executive, theatre writer-director and actor, widely known as an ‘Ad Guru’ for his iconic campaigns, especially for Amul Butter" },
     { img: "/images/gallery/amit-agarwal-with-actor-nawazuddin-siddiqui.jpg", cat: "celebrities", caption: "Shri Shri Amit Agarwal with Bollywood actor Nawazuddin Siddiqui" },
     { img: "/images/gallery/amit-agarwal-with-director-vishal-ranjan-mishra-and-nawazuddin-siddiqui.jpg", cat: "celebrities", caption: "Shri Shri Amit Agarwal with film director Vishal Ranjan Mishra and actor Nawazuddin Siddiqui" },
     { img: "/images/gallery/amit-agarwal-with-film-actor-ashutosh-rana.jpg", cat: "celebrities", caption: "Shri Shri Amit Agarwal with film actor Ashutosh Rana" },
